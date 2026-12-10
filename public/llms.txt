@@ -23,6 +23,12 @@ Author identity: Raúl Pacheco Rodríguez / @RaulprTech
 - RSS feed: https://raulpacheco.dev/feed.xml
 - XML sitemap: https://raulpacheco.dev/sitemap.xml
 
+## Featured Projects
+
+- Clinical-Core: https://raulpacheco.dev/projects/clinical-core
+- Shadow Trainer: https://raulpacheco.dev/projects/shadow-trainer
+- Acelerador experimental de rotaciones de baja precisión en SKY130: https://raulpacheco.dev/projects/acelerador-experimental-de-rotaciones-en-sky130
+
 ## English Entry Points
 
 - English home: https://raulpacheco.dev/en
